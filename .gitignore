@@ -1,0 +1,16 @@
+# WordPress uploads (media files)
+app/public/wp-content/uploads/
+
+# Database dumps
+app/sql/
+app/public/*.sql
+
+# WordPress config (contains DB credentials)
+app/public/wp-config.php
+
+# Local by WP Engine logs
+logs/
+
+# OS / editor
+.DS_Store
+Thumbs.db
