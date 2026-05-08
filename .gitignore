@@ -1,5 +1,25 @@
+# WordPress core (reinstall via WP, not stored in git)
+app/public/wp-includes/
+app/public/wp-admin/
+app/public/wp-*.php
+app/public/index.php
+app/public/xmlrpc.php
+app/public/license.txt
+app/public/readme.html
+
+# All plugins (reinstall via composer/WP)
+app/public/wp-content/plugins/
+
 # WordPress uploads (media files)
 app/public/wp-content/uploads/
+
+# UpdraftPlus backups
+app/public/wp-content/updraft/
+
+# Plugin-generated cache, logs, security data
+app/public/wp-content/cache/
+app/public/wp-content/wflogs/
+app/public/wp-content/maintenance/
 
 # Database dumps
 app/sql/
@@ -7,9 +27,11 @@ app/public/*.sql
 
 # WordPress config (contains DB credentials)
 app/public/wp-config.php
+app/public/wp-config-sample.php
 
-# Local by WP Engine logs
+# Local by WP Engine logs & config
 logs/
+conf/
 
 # OS / editor
 .DS_Store
