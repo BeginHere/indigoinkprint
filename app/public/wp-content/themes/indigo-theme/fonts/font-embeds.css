@@ -1,0 +1,56 @@
+@font-face {
+  font-family: 'AkzidenzGrotesk-Roman';
+  src: url('AkzidenzGroteskRoman.eot'); /* IE 5-8 */ 
+  src: local('☺'),             /* sneakily trick IE */
+        url('AkzidenzGroteskRoman.woff') format('woff'),    /* FF 3.6, Chrome 5, IE9 */
+        url('AkzidenzGroteskRoman.ttf') format('truetype'), /* Opera, Safari */
+        url('AkzidenzGroteskRoman.svg#AkzidenzGrotesk-Roman') format('svg'); /* iOS */
+}
+@font-face {
+  font-family: 'AkzidenzGrotesk-Light';
+  src: url('AkzidenzGroteskLight.eot'); /* IE 5-8 */ 
+  src: local('☺'),             /* sneakily trick IE */
+        url('AkzidenzGroteskLight.woff') format('woff'),    /* FF 3.6, Chrome 5, IE9 */
+        url('AkzidenzGroteskLight.ttf') format('truetype'), /* Opera, Safari */
+        url('AkzidenzGroteskLight.svg#AkzidenzGrotesk-Light') format('svg'); /* iOS */
+}
+@font-face {
+  font-family: 'AkzidenzGrotesk-LightItalic';
+  src: url('AkzidenzGroteskLightItalic.eot'); /* IE 5-8 */ 
+  src: local('☺'),             /* sneakily trick IE */
+        url('AkzidenzGroteskLightItalic.woff') format('woff'),    /* FF 3.6, Chrome 5, IE9 */
+        url('AkzidenzGroteskLightItalic.ttf') format('truetype'), /* Opera, Safari */
+        url('AkzidenzGroteskLightItalic.svg#AkzidenzGrotesk-LightItalic') format('svg'); /* iOS */
+}
+@font-face {
+  font-family: 'Geogrotesque-BoldItalic';
+  src: url('Geog-BdIt.eot'); /* IE 5-8 */ 
+  src: local('☺'),             /* sneakily trick IE */
+        url('Geog-BdIt.woff') format('woff'),    /* FF 3.6, Chrome 5, IE9 */
+        url('Geog-BdIt.otf') format('opentype'), /* Opera, Safari */
+        url('Geog-BdIt.svg#Geogrotesque-BoldItalic') format('svg'); /* iOS */
+}
+@font-face {
+  font-family: 'Geogrotesque-Bold';
+  src: url('Geog-Bd.eot'); /* IE 5-8 */ 
+  src: local('☺'),             /* sneakily trick IE */
+        url('Geog-Bd.woff') format('woff'),    /* FF 3.6, Chrome 5, IE9 */
+        url('Geog-Bd.otf') format('opentype'), /* Opera, Safari */
+        url('Geog-Bd.svg#Geogrotesque-Bold') format('svg'); /* iOS */
+}
+@font-face {
+  font-family: 'Geogrotesque-RegularItalic';
+  src: url('Geog-RgIt.eot'); /* IE 5-8 */ 
+  src: local('☺'),             /* sneakily trick IE */
+        url('Geog-RgIt.woff') format('woff'),    /* FF 3.6, Chrome 5, IE9 */
+        url('Geog-RgIt.otf') format('opentype'), /* Opera, Safari */
+        url('Geog-RgIt.svg#Geogrotesque-RegularItalic') format('svg'); /* iOS */
+}
+@font-face {
+  font-family: 'Geogrotesque-Regular';
+  src: url('Geog-Rg.eot'); /* IE 5-8 */ 
+  src: local('☺'),             /* sneakily trick IE */
+        url('Geog-Rg.woff') format('woff'),    /* FF 3.6, Chrome 5, IE9 */
+        url('Geog-Rg.otf') format('opentype'), /* Opera, Safari */
+        url('Geog-Rg.svg#Geogrotesque-Regular') format('svg'); /* iOS */
+}
