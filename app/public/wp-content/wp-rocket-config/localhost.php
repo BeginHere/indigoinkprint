@@ -1,13 +1,15 @@
 <?php
 defined( 'ABSPATH' ) || exit;
 
-$rocket_cookie_hash = '5cbcee9495d29af26972c107c7042216';
-$rocket_logged_in_cookie = 'wordpress_logged_in_5cbcee9495d29af26972c107c7042216';
+$rocket_cookie_hash = '7f1e0e8dff8818d1c2f579415daff8c7';
+$rocket_logged_in_cookie = 'wordpress_logged_in_7f1e0e8dff8818d1c2f579415daff8c7';
 $rocket_cache_mobile_files_tablet = 'desktop';
 $rocket_cache_reject_uri = '/quote-request-form/|/|/home-2/|/(?:.+/)?feed(?:/(?:.+/?)?)?$|/(?:.+/)?embed/|/(index.php/)?(.*)wp-json(/.*|$)';
 $rocket_cache_reject_cookies = 'wp-postpass_|wptouch_switch_toggle|comment_author_|comment_author_email_';
 $rocket_cache_reject_ua = 'facebookexternalhit|WhatsApp';
-$rocket_cache_query_strings = array();
+$rocket_cache_query_strings = array(
+  0 => 'q',
+);
 $rocket_secret_cache_key = '63ff42c5f2e9c577701884';
 $rocket_cache_ssl = 1;
 $rocket_cache_mobile = 1;
